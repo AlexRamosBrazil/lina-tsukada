@@ -34,7 +34,7 @@ O livro começa aos cinco anos de Lina: a última manhã com sua mãe Samara, o 
 
 ---
 
-# 🟦 Parte I — O Dia em que Ela Não Voltou
+# 🟦 Parte I — Ela Não Voltou
 
 A infância de Lina após a perda da mãe: a casa que continuou funcionando, o luto do pai e a convivência com a A.M.A.
 
