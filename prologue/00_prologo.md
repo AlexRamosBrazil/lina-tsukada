@@ -80,7 +80,7 @@ Ao lado dele, imóvel, havia uma figura alta e serena, de mãos lisas e olhos su
 
 A figura se abaixou um pouco, até ficar na altura dos olhos da menina. Suas mãos, quando se aproximaram, estavam aquecidas — exatamente na temperatura de um colo.
 
-— *“Boa noite, Lina”*, disse a A.M.A. - Assistente Materna Adaptativa - *“Estou aqui.”*
+— *“Boa noite, Lina”*, disse a A.M.A., *“Estou aqui.”*
 
 Lina olhou para a porta.
 
