@@ -46,7 +46,7 @@ Construir um corpo, ele descobriu, era um trabalho de memórias involuntárias. 
 
 A primeira vez que a figura ficou de pé, ela caiu.
 
-Não foi uma queda dramática. Os atuadores do tornozelo responderam um instante tarde demais, o centro de massa passou do ponto, e cento e tantos quilos de estrutura, sensores e intenções desabaram devagar sobre ele, que tentou segurar o que não tinha sido feito para ser segurado. Ele acabou sentado no chão da oficina, com a cabeça da máquina no colo, os óculos tortos no rosto e um cotovelo doendo, rindo sem querer.
+Não foi uma queda dramática. Os atuadores do tornozelo responderam um instante tarde demais, o centro de massa passou do ponto, e sessenta e tantos quilos de estrutura, sensores e intenções desabaram devagar sobre ele, que tentou segurar o que não tinha sido feito para ser segurado. Ele acabou sentado no chão da oficina, com a cabeça da máquina no colo, os óculos tortos no rosto e um cotovelo doendo, rindo sem querer.
 
 Rindo. Ele não ria desde a terça-feira.
 
