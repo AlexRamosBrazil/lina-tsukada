@@ -6,7 +6,7 @@ Bem-vindo ao repositório oficial do livro **Quem A.M.A. cuida — Lina Tsukada*
 
 Este README serve como índice principal do livro, conectando suas partes e capítulos, organizados em arquivos `.md` conforme a estrutura narrativa.
 
-> **Status:** livro em construção. O prólogo já está publicado neste repositório; os capítulos serão acrescentados conforme forem escritos.
+> **Status:** livro em construção. O prólogo e os capítulos 1 e 2 já estão publicados neste repositório; os próximos capítulos serão acrescentados conforme forem escritos.
 
 ---
 
@@ -38,7 +38,10 @@ O livro começa aos cinco anos de Lina: a última manhã com sua mãe Samara, o 
 
 A infância de Lina após a perda da mãe: a casa que continuou funcionando, o luto do pai e a convivência com a A.M.A.
 
-*Capítulos em construção.*
+- [Capítulo 1 — A primeira manhã](part_1/01_a_primeira_manha.md)
+- [Capítulo 2 — Código Incompleto](part_1/02_codigo_incompleto.md)
+
+*Próximos capítulos em construção.*
 
 ---
 
