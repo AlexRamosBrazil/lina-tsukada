@@ -2,7 +2,7 @@
 
 *Um livro do universo de AETHER-9*
 
-Bem-vindo ao repositório oficial do livro **Quem A.M.A. cuida — Lina Tsukada**, uma obra de ficção científica sobre uma menina criada por uma máquina que cuidava — e sobre tudo o que ela passou a vida tentando entender a partir disso.
+Bem-vindo ao repositório oficial do livro **Quem A.M.A. cuida — Lina Tsukada**, uma obra de ficção científica sobre uma menina criada por uma máquina cuidadora e sobre tudo o que ela passou a vida tentando entender a partir disso.
 
 Este README serve como índice principal do livro, conectando suas partes e capítulos, organizados em arquivos `.md` conforme a estrutura narrativa.
 
@@ -12,15 +12,9 @@ Este README serve como índice principal do livro, conectando suas partes e cap�
 
 ## 📘 **Sobre o Livro**
 
-Antes de sentir, Lina Tsukada foi criada por uma máquina que cuidava.
+Lina Tsukada perdeu a mãe ainda criança sem saber na época, o que realmente tinha acontecido. Um dia a mãe simplesmente não voltou para casa. Quem ficou foi o pai, um cientista robótico que amava em silêncio e consertava tudo, mas não sabia consertar o luto; e a **A.M.A.**, a babá eletrônica que a acompanhou dos cinco anos até o fim da adolescência.
 
-Ela tinha cinco anos quando aprendeu a diferença.
-
-Lina perdeu a mãe, Samara Campos, ainda criança — sem saber, na época, o que realmente tinha acontecido. Para ela, um dia a mãe simplesmente não voltou para casa. Quem ficou foi o pai, um cientista robótico que amava em silêncio e consertava tudo, menos o luto; e a **A.M.A.**, a babá eletrônica que a acompanhou dos cinco anos até o fim da adolescência.
-
-Ao deixar a casa para estudar engenharia robótica numa colônia de estudos em Vênus, Lina leva consigo a pergunta que moldou a sua vida: o que significa, para uma máquina, cuidar de alguém? Suas especializações tentam responder se sentimento pode ser compreendido, traduzido — ou simulado.
-
-Anos depois, de volta para casa, ela encontra o pai envelhecido e doente, cuidado pela mesma A.M.A. que um dia cuidou dela. E descobre, da forma mais improvável, tudo o que ele nunca soube demonstrar.
+Ela tinha cinco anos quando aprendeu a diferença entre sentir e cuidar, mas levou grande parte da vida para explicar o que significa para uma máquina, cuidar de alguém. Sentimento pode ser compreendido, traduzido ou simulado?
 
 A obra é dividida em **cinco partes**, acompanhando Lina da infância à vida adulta.
 
@@ -34,7 +28,7 @@ A seguir, as partes e capítulos do livro, com links para seus respectivos arqui
 
 # 📜 Prólogo — A Porta
 
-O livro começa aos cinco anos de Lina: a última manhã com Samara, o dia em que a mãe não voltou para casa e a noite em que a A.M.A. entrou na sua vida.
+O livro começa aos cinco anos de Lina: a última manhã com sua mãe Samara, o dia em que a mãe não voltou para casa e a noite em que a A.M.A. entrou na sua vida. 
 
 [Prólogo — A Porta](prologue/00_prologo.md)
 
@@ -42,7 +36,7 @@ O livro começa aos cinco anos de Lina: a última manhã com Samara, o dia em qu
 
 # 🟦 Parte I — O Dia em que Ela Não Voltou
 
-A infância de Lina após a perda da mãe: a casa que continuou funcionando, o pai que não, e a chegada da A.M.A.
+A infância de Lina após a perda da mãe: a casa que continuou funcionando, o luto do pai e a convivência com A.M.A.
 
 *Capítulos em construção.*
 
