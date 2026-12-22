@@ -100,7 +100,7 @@ Perto das quatro da manhã, a figura abriu a boca pela primeira vez e disse, com
 
 Ele ficou imóvel, com a chave de calibração na mão.
 
-Nos votos de casamento, Samara tinha recusado o texto pronto. Tinha olhado para ele diante de todo mundo, com os cabelos presos às pressas e o riso preso no meio da frase, e dito só aquilo que sabia cumprir: *“Eu não prometo que vai ser fácil. Eu prometo que eu fico. Nos dias bons, nos dias ruins e nos dias em que você esquecer onde pôs a bolsa — eu fico.”*
+Nos votos de casamento, Samara tinha recusado o texto pronto. Tinha olhado para ele diante de todo mundo, com os cabelos presos às pressas e o riso preso no meio da frase, e dito só aquilo que sabia cumprir: *“Eu não prometo que vai ser fácil. Eu prometo que eu fico. Nos dias bons, nos dias ruins e nos dias em que você esquecer onde pôs a bolsa — eu fico. Estou aqui.”*
 
 Todo mundo tinha rido. Ele tinha chorado, porque conhecia Samara e sabia que, para ela, aquilo era a promessa mais séria que existia.
 
