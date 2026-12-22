@@ -12,9 +12,9 @@ Este README serve como índice principal do livro, conectando suas partes e cap�
 
 ## 📘 **Sobre o Livro**
 
-Lina Tsukada perdeu a mãe ainda criança sem saber na época, o que realmente tinha acontecido. Um dia a mãe simplesmente não voltou para casa. Quem ficou foi o pai, um cientista robótico que amava em silêncio e consertava tudo, mas não sabia consertar o luto; e a **A.M.A.**, a babá eletrônica que a acompanhou dos cinco anos até o fim da adolescência.
+Lina Tsukada perdeu a mãe ainda criança sem saber na época o que realmente tinha acontecido. Um dia a mãe simplesmente não voltou para casa. Quem ficou foi o pai, um cientista robótico que amava em silêncio e consertava tudo, mas não sabia consertar o luto; e a **A.M.A.**, a babá eletrônica que a acompanhou dos cinco anos até o fim da adolescência.
 
-Ela tinha cinco anos quando aprendeu a diferença entre sentir e cuidar, mas levou grande parte da vida para explicar o que significa para uma máquina, cuidar de alguém. Sentimento pode ser compreendido, traduzido ou simulado?
+Ela tinha cinco anos quando aprendeu a diferença entre sentir e cuidar, mas levou grande parte da vida para explicar o que significa para uma máquina cuidar de alguém. Sentimento pode ser compreendido, traduzido ou simulado?
 
 A obra é dividida em **cinco partes**, acompanhando Lina da infância à vida adulta.
 
@@ -36,7 +36,7 @@ O livro começa aos cinco anos de Lina: a última manhã com sua mãe Samara, o 
 
 # 🟦 Parte I — O Dia em que Ela Não Voltou
 
-A infância de Lina após a perda da mãe: a casa que continuou funcionando, o luto do pai e a convivência com A.M.A.
+A infância de Lina após a perda da mãe: a casa que continuou funcionando, o luto do pai e a convivência com a A.M.A.
 
 *Capítulos em construção.*
 

@@ -3,7 +3,7 @@
 
 ## Prólogo — A Porta
 
-**Data aproximada:** Uma terça feira de agosto do ano terrestre de 2221  
+**Data aproximada:** Uma terça-feira de agosto do ano terrestre de 2221  
 **Local:** Uma casa comum em Norimonte, uma cidade que aprendia a ter medo
 
 ---
